@@ -58,13 +58,3 @@ Verifica siempre lo que genera la IA. La decisión y la responsabilidad son tuya
 └── .nojekyll           Indica a GitHub Pages que publique los archivos tal cual
 ```
 
-Las páginas son HTML estático, sin dependencias ni instalación. Se pueden abrir directamente en el navegador y se adaptan a computadoras y celulares (modo claro y oscuro automático).
-
-Los archivos de práctica no se descargan automáticamente: al tocarlos aparece una ventana que pide confirmar la descarga. Para que otro enlace pida confirmación, agrégale el atributo `data-descarga="nombre-del-archivo"` (y opcionalmente `data-meta="Excel · 34 KB"`) en una página que cargue `assets/descargas.js`.
-
-## Publicar en GitHub Pages
-
-1. Sube los cambios a la rama `main` del repositorio.
-2. En GitHub, entra a **Settings → Pages**.
-3. En **Build and deployment**, elige **Source: Deploy from a branch**, rama `main` y carpeta `/ (root)`. Guarda.
-4. En uno o dos minutos el sitio estará disponible en https://jona866.github.io/ia-para-negocios/
