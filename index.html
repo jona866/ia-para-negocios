@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IA para negocios · Material de apoyo</title>
+<meta name="description" content="Material de apoyo de la conferencia Inteligencia artificial para la gestión: de los datos a la decisión. Plantillas de prompts, glosario de IA generativa, tips y archivos de práctica.">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b1f3a%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2728%27 text-anchor=%27middle%27 fill=%27%237dd3fc%27%3EIA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilos.css">
+</head>
+<body>
+<nav class="topnav" aria-label="Principal"><div class="w"><b>IA para negocios</b><span class="links"><a href="index.html" aria-current="page">Inicio</a><a href="guia.html">Guía de prompts</a><a href="glosario.html">Glosario</a><a href="tips.html">Tips</a></span></div></nav>
+
+<style>
+.hero{background:var(--sea);color:#fff;padding:64px 0 56px}
+.hero h1{font-weight:300;font-size:clamp(40px,7vw,76px);max-width:14ch}
+.hero p{color:var(--sea-ink);font-size:18px;max-width:60ch;margin:18px 0 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:36px}
+.steps div{background:var(--sea2);border-radius:14px;padding:16px}
+.steps b{display:block;color:var(--sky);font-size:20px}
+.steps span{font-size:14px;color:var(--sea-ink)}
+@media(max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero"><div class="w">
+<h1>IA para negocios: de los datos a la decisión</h1>
+<p>Material de apoyo de la conferencia del Día del Administrador 2026. Todo funciona con asistentes de IA gratuitos y sin saber programar.</p>
+<div class="steps">
+<div><b>Pensar</b><span>Ideas, planes y borradores</span></div>
+<div><b>Analizar</b><span>Ventas, gastos y decisiones</span></div>
+<div><b>Crear</b><span>Textos e imágenes para vender</span></div>
+<div><b>Automatizar</b><span>Tareas que se hacen solas</span></div>
+</div>
+</div></header>
+
+<style>
+main section{padding:44px 0 8px}
+main h2{font-size:clamp(28px,4vw,40px);font-weight:600}
+.lead{color:var(--muted);max-width:70ch;margin:8px 0 22px}
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.res a{display:flex;flex-direction:column;gap:8px;background:var(--card);border-radius:18px;padding:22px;text-decoration:none;transition:transform .15s}
+.res a:hover{transform:translateY(-2px)}
+.res h3{font-size:24px}.res p{margin:0;color:var(--muted)}
+.res .go{margin-top:auto;font-weight:700;color:var(--accent-ink)}
+.files{display:grid;gap:10px}
+.files a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-decoration:none;transition:border-color .15s,background .15s}
+.files a:hover{border-color:var(--pink);background:var(--card)}
+.files .info{display:grid;gap:2px}
+.files b{font-size:18px}.files .info span{color:var(--muted)}
+.ladder{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:end}
+.ladder div{background:var(--card);border-radius:18px;padding:20px}
+.ladder div:nth-child(1){min-height:180px}.ladder div:nth-child(2){min-height:230px}.ladder div:nth-child(3){min-height:280px;background:var(--sea);color:#fff}
+.ladder small{color:var(--accent-ink);font-weight:700}.ladder div:nth-child(3) small{color:var(--sky)}
+.ladder h3{font-size:22px;margin:6px 0 8px}.ladder p{margin:0;color:var(--muted);font-size:15px}.ladder div:nth-child(3) p{color:var(--sea-ink)}
+@media(max-width:760px){.ladder{grid-template-columns:1fr}.ladder div{min-height:0!important}}
+.sem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sem div{border-radius:16px;padding:18px;color:#0a2540}.sem h3{font-size:20px;margin-bottom:4px}.sem p{margin:0}
+@media(max-width:760px){.sem{grid-template-columns:1fr}}
+footer{background:var(--sea);color:var(--sea-ink);margin-top:52px;padding:28px 0;font-size:14px}
+</style>
+<main class="w">
+<section>
+<h2>Material</h2>
+<p class="lead">Ábrelo desde el celular o la computadora. Funciona con cualquier asistente de IA.</p>
+<div class="res">
+<a href="guia.html"><h3>Guía de prompts</h3><p>Plantillas listas para copiar: analizar ventas, crear publicaciones, atender clientes y tareas de oficina. Elige tu tipo de negocio y se adaptan solas.</p><span class="go">Abrir guía →</span></a>
+<a href="glosario.html"><h3>Glosario de IA generativa</h3><p>Tokens, ventana de contexto, agentes, alucinaciones y más, explicados sin tecnicismos y con ejemplos de negocio.</p><span class="go">Abrir glosario →</span></a>
+<a href="tips.html"><h3>Tips básicos</h3><p>Cómo convertir una idea en un buen prompt, copywriting para redes sociales y qué hacer cuando la respuesta no convence.</p><span class="go">Ver tips →</span></a>
+</div>
+</section>
+
+<section>
+<h2>Archivos de práctica</h2>
+<p class="lead">Ventas ficticias de septiembre a noviembre de 2026 para replicar los ejemplos. Incluyen una columna de clientes inventados para practicar a borrarla antes de subir el archivo, y algunos errores a propósito para practicar la verificación.</p>
+<p class="dl-note"><b>Aviso:</b> al tocar un archivo se te pedirá confirmar antes de descargarlo a tu dispositivo.</p>
+<div class="files">
+<a href="datos/ventas_postres_dulce_antojo.xlsx" data-descarga="ventas_postres_dulce_antojo.xlsx" data-meta="Excel · 34 KB"><span class="info"><b>Dulce Antojo · Postres</b><span>Repostería casera</span></span><span class="dl-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Descargar Excel · 34 KB</span></a>
+<a href="datos/ventas_cafeteria_cafe_tres_cuadras.xlsx" data-descarga="ventas_cafeteria_cafe_tres_cuadras.xlsx" data-meta="Excel · 58 KB"><span class="info"><b>Café Tres Cuadras · Cafetería</b><span>Cafetería de barrio</span></span><span class="dl-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Descargar Excel · 58 KB</span></a>
+<a href="datos/ventas_comida_casera_cocina_dona_mari.xlsx" data-descarga="ventas_comida_casera_cocina_dona_mari.xlsx" data-meta="Excel · 59 KB"><span class="info"><b>Cocina Doña Mari · Comida casera</b><span>Cocina económica yucateca</span></span><span class="dl-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>Descargar Excel · 59 KB</span></a>
+</div>
+</section>
+
+<section>
+<h2>Cómo replicar el ejercicio</h2>
+<p class="lead">Registrar → proteger → preguntar → verificar → decidir.</p>
+<div class="res" style="counter-reset:n">
+<div style="background:var(--card);border-radius:18px;padding:20px"><b>1. Descarga un archivo</b><p style="color:var(--muted);margin:6px 0 0">Elige uno de los tres negocios.</p></div>
+<div style="background:var(--card);border-radius:18px;padding:20px"><b>2. Borra los datos personales</b><p style="color:var(--muted);margin:6px 0 0">Elimina las columnas Cliente y Teléfono antes de subirlo.</p></div>
+<div style="background:var(--card);border-radius:18px;padding:20px"><b>3. Súbelo a un asistente de IA</b><p style="color:var(--muted);margin:6px 0 0">Usa las plantillas de “Analizar tus ventas” en orden.</p></div>
+<div style="background:var(--card);border-radius:18px;padding:20px"><b>4. Verifica y decide</b><p style="color:var(--muted);margin:6px 0 0">¿Detectó los errores? Compara un número con tu Excel y define una acción.</p></div>
+</div>
+</section>
+
+<section>
+<h2>La escalera de la automatización</h2>
+<p class="lead">No necesitas programar para empezar. Sube un escalón a la vez.</p>
+<div class="ladder">
+<div><small>Nivel 1</small><h3>Plantillas</h3><p>Copias y pegas prompts ya probados en tu asistente de IA.</p></div>
+<div><small>Nivel 2</small><h3>Automatización nativa</h3><p>Las apps hacen cosas solas: un formulario que llena tu hoja de cálculo, publicaciones programadas en redes, respuestas automáticas de WhatsApp Business.</p></div>
+<div><small>Nivel 3</small><h3>Flujos conectados</h3><p>Una app dispara a otra: llega un pedido, la IA lo clasifica y te llega un aviso. Se hace con herramientas de automatización sin código.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Uso responsable</h2>
+<p class="lead">Antes de subir algo, pregúntate de qué color es.</p>
+<div class="sem">
+<div style="background:var(--ok)"><h3>Verde</h3><p>Precios, menú, catálogo, información pública, ideas.</p></div>
+<div style="background:var(--warn)"><h3>Amarillo</h3><p>Ventas y gastos propios, siempre sin nombres ni teléfonos.</p></div>
+<div style="background:var(--stop)"><h3>Rojo</h3><p>Datos de clientes o empleados, cuentas, contraseñas, información confidencial.</p></div>
+</div>
+<p class="lead" style="margin-top:16px">Verifica siempre lo que genera la IA. La decisión y la responsabilidad son tuyas.</p>
+</section>
+</main>
+<footer><div class="w">Conferencia “Inteligencia artificial para la gestión: de los datos a la decisión” · Día del Administrador 2026 · Los datos de los archivos de práctica son ficticios.</div></footer>
+<script src="assets/descargas.js"></script>
+</body>
+</html>

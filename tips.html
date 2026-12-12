@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tips básicos · IA para negocios</title>
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b1f3a%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2728%27 text-anchor=%27middle%27 fill=%27%237dd3fc%27%3EIA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilos.css">
+<style>html{scroll-padding-top:20px}</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Principal"><div class="w"><b>IA para negocios</b><span class="links"><a href="index.html">Inicio</a><a href="guia.html">Guía de prompts</a><a href="glosario.html">Glosario</a><a href="tips.html" aria-current="page">Tips</a></span></div></nav>
+
+<style>
+.hero{background:var(--sea);color:#fff;padding:52px 0 40px}
+.hero h1{font-weight:300;font-size:clamp(36px,6vw,62px)}
+.hero p{color:var(--sea-ink);font-size:17px;max-width:60ch;margin:14px 0 0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.jump a{background:var(--sea2);color:#fff;text-decoration:none;border-radius:999px;padding:10px 16px;font-weight:600;font-size:14px}
+.jump a:hover{background:var(--pink)}
+</style>
+<header class="hero"><div class="w">
+<h1>Tips básicos</h1>
+<p>Lo mínimo para sacarle más provecho a cualquier asistente de IA generativa.</p>
+<div class="jump"><a href="#idea">De la idea al prompt</a><a href="#mejorar">Mejorar la respuesta</a><a href="#copy">Copywriting para redes</a><a href="#imagen">Imágenes con IA</a></div>
+</div></header>
+
+<style>
+main section{padding:44px 0 8px}
+main h2{font-size:clamp(28px,4vw,40px);font-weight:600}
+.lead{color:var(--muted);max-width:70ch;margin:8px 0 22px}
+.tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.tips div{background:var(--card);border-radius:16px;padding:18px}
+.tips b{display:block;font-size:18px;margin-bottom:4px}
+.tips p{margin:0;color:var(--muted);font-size:15px}
+.ex{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:16px}
+.ex div{border-radius:16px;padding:18px;border:1px solid var(--line)}
+.ex div:last-child{background:var(--sea);color:#fff;border-color:var(--sea)}
+.ex small{font-weight:700;color:var(--accent-ink)}.ex div:last-child small{color:var(--sky)}
+.ex p{margin:6px 0 0}
+@media(max-width:760px){.ex{grid-template-columns:1fr}}
+.q{counter-reset:q;display:grid;gap:10px}
+.q div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border-radius:14px;padding:14px}
+.q div::before{counter-increment:q;content:counter(q);display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--pink);color:#fff;font-weight:700}
+.q b{display:block}.q span{color:var(--muted);font-size:15px}
+footer{background:var(--sea);color:var(--sea-ink);margin-top:52px;padding:28px 0;font-size:14px}
+</style>
+<main class="w">
+
+<section id="idea">
+<h2>De la idea al prompt</h2>
+<p class="lead">Antes de escribir, contesta estas cinco preguntas. Cada respuesta se convierte en una parte del prompt.</p>
+<div class="q">
+<div><p style="margin:0"><b>¿Qué quiero lograr?</b><span>Vender más los martes, responder más rápido, entender mis números. → Tarea</span></p></div>
+<div><p style="margin:0"><b>¿Para quién es?</b><span>Mis clientes, mi jefe, un proveedor. Define el tono y el formato. → Tono</span></p></div>
+<div><p style="margin:0"><b>¿Qué sé yo que la IA no sabe?</b><span>Tu negocio, tus precios, tu ciudad, tus clientes, lo que ya intentaste. → Contexto</span></p></div>
+<div><p style="margin:0"><b>¿Cómo quiero el resultado?</b><span>Tabla, lista, 3 opciones, máximo 60 palabras, en un correo. → Formato</span></p></div>
+<div><p style="margin:0"><b>¿Cómo sabré que está bien?</b><span>Lo que no debe hacer o decir, y cómo vas a comprobarlo. → Límites</span></p></div>
+</div>
+<div class="ex">
+<div><small>Idea</small><p>“Quiero vender más café en las tardes.”</p></div>
+<div><small>Prompt</small><p>“Actúa como asesor de ventas. Tengo una cafetería de barrio cerca de oficinas; en las mañanas vendo bien, pero de 3 a 6 pm casi no entra nadie. Propón 5 promociones para la tarde, en una tabla con idea, costo aproximado y cómo medir si funcionó. Que sean sencillas y de bajo costo.”</p></div>
+</div>
+</section>
+
+<section id="mejorar">
+<h2>Cuando la respuesta no convence</h2>
+<p class="lead">El primer resultado es un borrador. Conversa con la IA para mejorarlo.</p>
+<div class="tips">
+<div><b>Pide que te pregunte</b><p>“Antes de responder, hazme las preguntas que necesites para hacerlo bien.”</p></div>
+<div><b>Da un ejemplo</b><p>Pega una publicación o un correo que te guste y pide “algo con este estilo”.</p></div>
+<div><b>Pide opciones</b><p>“Dame 5 versiones” y quédate con la mejor, o combina partes.</p></div>
+<div><b>Corrige en concreto</b><p>En vez de “mejóralo”, di “más corto”, “más formal” o “quita los emojis”.</p></div>
+<div><b>Divide la tarea</b><p>Primero el análisis, luego la conclusión, luego el texto. Paso a paso sale mejor.</p></div>
+<div><b>Empieza de nuevo</b><p>Si el chat ya es muy largo, abre uno nuevo y pega un resumen de lo importante.</p></div>
+</div>
+</section>
+
+<section id="copy">
+<h2>Copywriting para redes sociales</h2>
+<p class="lead">La IA escribe el borrador; tú decides si suena a tu negocio. Revisa que cumpla con esto.</p>
+<div class="tips">
+<div><b>Gancho en la primera línea</b><p>Es lo único que se ve antes del “ver más”. Una pregunta, un dato o un antojo.</p></div>
+<div><b>Beneficio, no característica</b><p>No “pastel de 3 leches”, sino “el postre que todos te van a pedir en la reunión”.</p></div>
+<div><b>Una sola acción</b><p>Pide por WhatsApp, aparta, visítanos. Solo una, clara y al final.</p></div>
+<div><b>Corto y fácil de leer</b><p>Frases breves y saltos de línea. En el celular nadie lee bloques largos.</p></div>
+<div><b>Habla como hablas</b><p>Usa las palabras de tus clientes y de tu ciudad. Evita frases exageradas o genéricas.</p></div>
+<div><b>Emojis y hashtags con medida</b><p>Pocos emojis que acompañen, y 3 a 5 hashtags locales y de tu giro.</p></div>
+<div><b>Incluye lo práctico</b><p>Precio, horario o fecha límite. Ahorra preguntas y facilita la compra.</p></div>
+<div><b>Constancia</b><p>Mejor 3 publicaciones a la semana todas las semanas que 10 un día y luego nada.</p></div>
+</div>
+<div class="ex">
+<div><small>Antes</small><p>“Tenemos cheesecake de maracuyá. Pídelo.”</p></div>
+<div><small>Después</small><p>“¿Viernes de antojo? 🍰 Nuestro cheesecake de maracuyá: cremoso, fresco y hecho hoy. Solo $65 la rebanada. Aparta el tuyo por WhatsApp antes de las 5 pm. #PostresMérida #AntojoYucateco #HechoEnCasa”</p></div>
+</div>
+</section>
+
+<section id="imagen">
+<h2>Imágenes con IA</h2>
+<p class="lead">Describe la imagen como si se la explicaras a un fotógrafo.</p>
+<div class="tips">
+<div><b>Sujeto</b><p>Qué aparece: “una rebanada de cheesecake de maracuyá”.</p></div>
+<div><b>Escenario</b><p>Dónde: “sobre una mesa de madera clara en una cafetería acogedora”.</p></div>
+<div><b>Luz y color</b><p>“Luz natural de la mañana, colores cálidos”.</p></div>
+<div><b>Estilo y encuadre</b><p>“Fotografía profesional de comida, vista cenital, formato cuadrado”.</p></div>
+<div><b>Sin texto</b><p>Pide la imagen sin letras y agrega el texto después en tu editor de diseño.</p></div>
+<div><b>Que no engañe</b><p>La imagen debe parecerse a tu producto real. Para tu catálogo, usa fotos reales.</p></div>
+</div>
+</section>
+</main>
+<footer><div class="w">Material de apoyo · Conferencia “Inteligencia artificial para la gestión: de los datos a la decisión” · Día del Administrador 2026</div></footer>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de prompts para tu negocio</title>
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230b1f3a%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Arial%27 font-weight=%27700%27 font-size=%2728%27 text-anchor=%27middle%27 fill=%27%237dd3fc%27%3EIA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilos.css">
+<style>pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Principal"><div class="w"><b>IA para negocios</b><span class="links"><a href="index.html">Inicio</a><a href="guia.html" aria-current="page">Guía de prompts</a><a href="glosario.html">Glosario</a><a href="tips.html">Tips</a></span></div></nav>
+
+<style>
+.hero{background:var(--sea);color:#fff;padding:56px 0 40px}
+.hero h1{font-weight:300;font-size:clamp(36px,6vw,64px);max-width:16ch}
+.hero p{color:var(--sea-ink);max-width:62ch;font-size:17px;margin:18px 0 0}
+.formula{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:34px}
+.formula div{background:var(--sea2);border-radius:14px;padding:16px}
+.formula b{display:block;color:var(--sky);font-size:22px;font-weight:700}
+.formula span{font-size:14px;color:var(--sea-ink)}
+@media(max-width:760px){.formula{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="hero"><div class="w">
+<h1>Plantillas de prompts para tu negocio y tu trabajo</h1>
+<p>Elige tu tipo de negocio, completa tus datos y copia la plantilla. Funcionan en cualquier asistente de IA gratuito. Entre más contexto le das, mejor responde.</p>
+<div class="formula">
+<div><b>Rol</b><span>Quién quieres que sea: “Actúa como asesor de ventas…”</span></div>
+<div><b>Contexto</b><span>Tu negocio, tus clientes, tu situación.</span></div>
+<div><b>Tarea</b><span>Qué necesitas, con un verbo claro.</span></div>
+<div><b>Formato</b><span>Tabla, lista, 3 opciones, máximo 80 palabras…</span></div>
+<div><b>Tono y límites</b><span>Cercano, formal, sin tecnicismos, qué evitar.</span></div>
+</div>
+</div></header>
+
+<style>
+.ctrl{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 0}
+.ctrl .w{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--sea);color:#fff;border-color:var(--sea)}
+@media (prefers-color-scheme:dark){.seg button[aria-pressed=true]{background:var(--sky);color:var(--sea);border-color:var(--sky)}}
+label{font-size:13px;color:var(--muted);display:grid;gap:4px}
+input{font:inherit;font-size:16px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:min(260px,80vw);min-height:44px}
+nav.scroll{display:flex;gap:16px;padding-top:10px;white-space:nowrap;-webkit-overflow-scrolling:touch}
+nav.scroll a{flex:none;padding:6px 0}
+nav a{color:var(--ink);font-weight:600;text-decoration:none;font-size:14px}
+nav a:hover{color:var(--accent-ink)}
+@media(max-width:900px){.ctrl{position:static}}
+</style>
+<div class="ctrl"><div class="w">
+<div><label>Tipo de negocio</label><div class="seg" id="seg"></div></div>
+<label>Nombre del negocio<input id="fNombre"></label>
+<label>Ciudad<input id="fCiudad"></label>
+<nav class="scroll" style="flex-basis:100%">
+<a href="#empezar">Empezar</a><a href="#analizar">Analizar ventas</a><a href="#crear">Crear contenido</a><a href="#clientes">Atender clientes</a><a href="#trabajo">En tu trabajo</a><a href="#responsable">Uso responsable</a>
+</nav>
+</div></div>
+
+<style>
+main section{padding:40px 0 8px}
+main h2{font-size:clamp(28px,4vw,40px);font-weight:600}
+.lead{color:var(--muted);max-width:70ch;margin:8px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+.p{background:var(--card);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.p h3{font-size:18px;font-weight:700}
+.p small{color:var(--muted)}
+.p pre{white-space:pre-wrap;margin:0;font:15px/1.5 "Hanken Grotesk",system-ui,sans-serif;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;flex:1}
+.p button{align-self:flex-start;border:0;background:var(--pink);color:#fff;font-weight:700;border-radius:10px;padding:10px 16px;min-height:44px}
+.tag{font-size:12px;font-weight:700;color:var(--accent-ink)}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px}
+@media(max-width:760px){.vs{grid-template-columns:1fr}}
+.bad pre{opacity:.75}
+</style>
+<main class="w" id="app"></main>
+
+<style>
+.sem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sem div{border-radius:16px;padding:18px;color:#0a2540}
+.sem h3{font-size:20px;margin-bottom:6px}
+.sem ul{margin:0;padding-left:18px}
+@media(max-width:760px){.sem{grid-template-columns:1fr}}
+.tips{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px;margin:18px 0 0;padding:0;list-style:none}
+.tips li{border:1px solid var(--line);border-radius:14px;padding:14px}
+footer{background:var(--sea);color:var(--sea-ink);margin-top:48px;padding:28px 0;font-size:14px}
+</style>
+<section class="w" id="responsable" style="padding:40px 20px 8px">
+<h2>Uso responsable: el semáforo de datos</h2>
+<p class="lead">Antes de pegar o subir información a un asistente de IA, pregúntate de qué color es.</p>
+<div class="sem">
+<div style="background:var(--ok)"><h3>Verde: adelante</h3><ul><li>Precios, menú, catálogo</li><li>Información pública del negocio</li><li>Ideas, textos y borradores</li></ul></div>
+<div style="background:var(--warn)"><h3>Amarillo: con cuidado</h3><ul><li>Ventas y gastos propios</li><li>Siempre sin nombres ni teléfonos de clientes</li><li>Borra columnas personales antes de subir</li></ul></div>
+<div style="background:var(--stop)"><h3>Rojo: nunca</h3><ul><li>Datos personales de clientes o empleados</li><li>Cuentas bancarias, contraseñas, tarjetas</li><li>Información confidencial de la empresa</li></ul></div>
+</div>
+<ul class="tips">
+<li><b>Verifica los números.</b> Pide que te muestre cómo calculó y compara al menos un dato con tu Excel.</li>
+<li><b>La IA puede inventar.</b> Revisa nombres, fechas, precios y datos antes de publicar.</li>
+<li><b>Revisa tus datos.</b> Errores de captura (un nombre mal escrito, una cantidad de más) cambian los resultados.</li>
+<li><b>Tú decides.</b> La IA sugiere; la decisión y la responsabilidad son tuyas.</li>
+<li><b>En tu trabajo,</b> usa solo las herramientas que tu empresa autoriza.</li>
+</ul>
+</section>
+<footer><div class="w">Material de apoyo · Conferencia “Inteligencia artificial para la gestión: de los datos a la decisión” · Día del Administrador 2026</div></footer>
+
+<script>
+{
+const NEG={
+ postres:{t:"Postres",nombre:"Dulce Antojo",giro:"una repostería casera que vende pasteles, pays, flanes y brownies por WhatsApp, Instagram, en mostrador y en ferias",prod:"cheesecake de maracuyá",cli:"familias y jóvenes que buscan un antojo o un pastel para celebrar",evento:"la próxima feria de emprendimiento"},
+ cafe:{t:"Cafetería",nombre:"Café Tres Cuadras",giro:"una cafetería de barrio que vende café, bebidas frías, pan y alimentos ligeros en mostrador y por apps de entrega",prod:"frappé de horchata",cli:"estudiantes y oficinistas de la zona",evento:"la próxima semana"},
+ comida:{t:"Comida casera",nombre:"Cocina Doña Mari",giro:"una cocina económica de comida yucateca casera que vende comida corrida por WhatsApp, en mostrador y por apps de entrega, de lunes a sábado",prod:"poc chuc",cli:"trabajadores y familias que buscan comida casera a buen precio",evento:"la próxima semana"}
+};
+let k="postres";const st={nombre:"",ciudad:"Mérida"};
+const S=[
+{id:"empezar",h:"Empezar: la diferencia está en cómo lo pides",l:"El mismo pedido, dos resultados muy distintos.",vs:true,items:[
+ {t:"Prompt pobre",tag:"Así no",x:"Hazme una publicación de {prodc}."},
+ {t:"Prompt completo",tag:"Así sí",x:"Actúa como especialista en marketing para pequeños negocios.\nTengo {nombre}, {giro}, en {ciudad}. Mis clientes son {cli}.\nEscribe 3 opciones de texto para una publicación de Facebook e Instagram que promocione nuestro {prod}.\nFormato: cada opción con un gancho en la primera línea, máximo 60 palabras, una llamada a la acción para pedir por WhatsApp y 3 hashtags locales.\nTono: cercano y antojable. Evita palabras exageradas como “el mejor del mundo”."}
+]},
+{id:"analizar",h:"Analizar tus ventas",l:"Sube tu archivo de Excel (sin columnas de clientes) y usa estas plantillas en orden.",items:[
+ {t:"1. Análisis general",x:"Actúa como analista de negocios para pequeñas empresas.\nTe comparto el registro de ventas de {nombre}, {giro}.\nAnaliza el archivo y dime:\n1. Los 3 productos que más venden (en dinero y en unidades).\n2. Qué producto deja más ganancia (precio menos costo).\n3. Qué días de la semana y qué horarios se vende más.\n4. Por qué canal llegan más ventas.\nFormato: una tabla breve por punto y al final 3 conclusiones en lenguaje sencillo, sin tecnicismos."},
+ {t:"2. Revisa la calidad de los datos",x:"Antes de seguir, revisa el archivo y avísame si encuentras:\n- Productos con nombres parecidos que podrían ser el mismo (errores de escritura).\n- Cantidades fuera de lo normal.\n- Celdas vacías o totales que no coinciden con cantidad por precio.\nMuéstrame las filas con problema y explica cómo afectan los resultados."},
+ {t:"3. Muestra tus cálculos",x:"Muéstrame paso a paso cómo calculaste las ventas totales del producto número 1 y las de el mejor día de la semana, para poder comprobarlo en mi Excel."},
+ {t:"4. Decide cuánto producir",x:"Con base en las ventas, ayúdame a planear {evento}.\nSugiere cuántas unidades preparar de cada producto, considerando el día de la semana con más ventas y un margen de seguridad del 10 %.\nFormato: tabla con producto, cantidad sugerida y razón en una línea."},
+ {t:"5. Una gráfica clara",x:"Haz una gráfica de barras con las ventas totales por día de la semana, ordenadas de lunes a domingo, con título y montos visibles. Después dime en una frase qué decisión tomarías con esa gráfica."},
+ {t:"6. Costos y precio de venta",x:"Actúa como asesor financiero de pequeños negocios.\nMi {prod} tiene estos costos: [ingredientes], [empaque], [gas/luz aproximado], [mi tiempo].\nCalcula el costo por unidad y propón 3 precios de venta con su margen de ganancia, comparados con lo que suele costar en {ciudad}.\nExplica en lenguaje sencillo cuál conviene y por qué."}
+]},
+{id:"crear",h:"Crear contenido para redes",l:"Del hallazgo a la publicación. Cambia lo que está entre corchetes.",items:[
+ {t:"Publicación a partir de un dato",x:"Descubrí que [hallazgo, por ejemplo: los viernes vendemos el doble de {prod}].\nEscribe 3 publicaciones para Facebook e Instagram de {nombre} que aprovechen ese dato, para publicar [día].\nCada una: gancho en la primera línea, máximo 50 palabras, llamada a la acción para pedir por WhatsApp y 3 hashtags de {ciudad}.\nTono cercano y alegre."},
+ {t:"Imagen para la publicación",x:"Crea una imagen cuadrada, estilo fotografía profesional de comida, de {prod} sobre una mesa de madera clara, luz natural de la mañana, fondo desenfocado de un local acogedor en {ciudad}, colores cálidos. Sin texto en la imagen."},
+ {t:"Calendario de contenido",x:"Actúa como community manager de {nombre}, {giro}.\nArma un calendario de publicaciones para 1 semana: 4 publicaciones.\nFormato de tabla: día, hora sugerida, tipo (producto, detrás de cámaras, promoción, cliente), idea de imagen y texto corto.\nToma en cuenta que mis clientes son {cli}."},
+ {t:"Descripción de producto (copywriting)",x:"Escribe la descripción de {prod} para el catálogo de WhatsApp de {nombre}.\nMáximo 40 palabras, que despierte el antojo, mencione ingredientes o características clave y el precio [precio]. Dame 2 versiones: una divertida y una elegante."},
+ {t:"Pitch para la feria",x:"Ayúdame a preparar un pitch de 1 minuto para presentar {nombre} en una feria de emprendimiento.\nIncluye: problema que resolvemos, qué nos hace diferentes, producto estrella ({prod}), resultados [ventas o clientes] y una invitación a probarnos.\nLenguaje natural, para decirlo en voz alta."}
+]},
+{id:"clientes",h:"Atender a tus clientes",l:"Textos listos para WhatsApp Business y redes.",items:[
+ {t:"Mensajes automáticos de WhatsApp Business",x:"Redacta para {nombre} ({giro}):\n1. Mensaje de bienvenida (máximo 30 palabras).\n2. Mensaje de ausencia fuera de horario, con el horario [horario].\n3. Cinco respuestas rápidas: precios, horario, ubicación, formas de pago y cómo hacer un pedido.\nTono amable y breve, con un emoji como máximo por mensaje."},
+ {t:"Responder un comentario negativo",x:"Un cliente dejó este comentario: “[comentario]”.\nEscribe una respuesta pública para {nombre}: empática, sin discutir, que ofrezca una solución concreta e invite a continuar por mensaje privado. Máximo 50 palabras."},
+ {t:"Encuesta rápida de satisfacción",x:"Crea una encuesta de 5 preguntas para los clientes de {nombre}, que se conteste en menos de 1 minuto desde el celular. Incluye 3 de opción múltiple, 1 de calificación del 1 al 5 y 1 abierta."}
+]},
+{id:"trabajo",h:"En tu trabajo",l:"Para quienes ya trabajan en una empresa. Recuerda usar solo las herramientas que tu empresa autoriza.",items:[
+ {t:"Resumen ejecutivo para tu jefe",x:"Actúa como analista administrativo.\nCon el archivo de ventas adjunto, escribe un resumen ejecutivo para mi jefe:\n- 5 puntos clave, cada uno en una línea.\n- 1 riesgo o alerta.\n- 1 recomendación concreta.\nLenguaje formal y directo, sin tecnicismos."},
+ {t:"Minuta de reunión",x:"Convierte estas notas de reunión en una minuta formal con: asistentes, temas tratados, acuerdos, responsables y fechas compromiso.\nNotas: [pega tus notas]"},
+ {t:"Correo formal",x:"Redacta un correo formal a [proveedor/cliente] para [objetivo: pedir una cotización, aclarar un pago, dar seguimiento].\nContexto: [detalles].\nTono cordial y profesional, máximo 120 palabras, con asunto."},
+ {t:"Clasificar comentarios",x:"Te comparto comentarios de clientes. Clasifícalos en: precio, servicio, calidad del producto, tiempo de entrega u otro. Indica cuántos hay de cada tipo, si son positivos o negativos, y los 3 temas que más se repiten.\nComentarios: [pega los comentarios]"},
+ {t:"Proponer una automatización",x:"Ayúdame a proponer a mi jefe la automatización de esta tarea: [tarea repetitiva].\nHoy me toma [tiempo] cada [semana/mes].\nArma una propuesta de 1 página con: problema, solución propuesta, piloto de 2 semanas, horas ahorradas al año y riesgos.\nLenguaje claro y convincente."}
+]}
+];
+const app=document.getElementById('app'),seg=document.getElementById('seg'),fN=document.getElementById('fNombre'),fC=document.getElementById('fCiudad');
+const esc=s=>s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fill=x=>{const n=NEG[k],nm=st.nombre||n.nombre,pr=n.prod;return x.replace(/\{nombre\}/g,nm).replace(/\{giro\}/g,n.giro).replace(/\{ciudad\}/g,st.ciudad||"mi ciudad").replace(/\{prodc\}/g,pr).replace(/\{prod\}/g,pr).replace(/\{cli\}/g,n.cli).replace(/\{evento\}/g,n.evento)};
+const card=(it,i,s)=>`<div class="p ${it.tag==='Así no'?'bad':''}">${it.tag?`<span class="tag">${it.tag}</span>`:''}<h3>${it.t}</h3><pre id="p-${s}-${i}">${esc(fill(it.x))}</pre><button data-c="p-${s}-${i}">Copiar</button></div>`;
+function render(){
+ seg.innerHTML=Object.entries(NEG).map(([key,v])=>`<button data-k="${key}" aria-pressed="${key===k}">${v.t}</button>`).join('');
+ fN.placeholder=NEG[k].nombre;
+ app.innerHTML=S.map(s=>`<section id="${s.id}"><h2>${s.h}</h2><p class="lead">${s.l}</p><div class="${s.vs?'vs':'grid'}">${s.items.map((it,i)=>card(it,i,s.id)).join('')}</div></section>`).join('');
+}
+seg.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;k=b.dataset.k;try{localStorage.setItem('gp-k',k)}catch(_){}render()});
+fN.addEventListener('input',()=>{st.nombre=fN.value.trim();render()});
+fC.addEventListener('input',()=>{st.ciudad=fC.value.trim();render()});
+app.addEventListener('click',async e=>{const b=e.target.closest('button[data-c]');if(!b)return;const t=document.getElementById(b.dataset.c).textContent;try{await navigator.clipboard.writeText(t);b.textContent='¡Copiado!'}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.c));const sl=getSelection();sl.removeAllRanges();sl.addRange(r);b.textContent='Seleccionado, usa Ctrl+C'}setTimeout(()=>b.textContent='Copiar',1800)});
+try{const s=localStorage.getItem('gp-k');if(s&&NEG[s])k=s}catch(_){}
+fC.value=st.ciudad;
+render();
+}
+</script>
+</body>
+</html>
